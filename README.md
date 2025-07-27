@@ -81,7 +81,6 @@ The app will recognize this user and display a greeting after login.
 ├── templates/
 │   ├── landing.html
 │   ├── login.html
-│   ├── create_account.html
 │   ├── select_elements.html
 │   ├── customize_elements.html
 │   └── equity_checklist.html
